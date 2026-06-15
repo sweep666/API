@@ -1,0 +1,25 @@
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.csproj.AssemblyReference.cache
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project_tamagotchi.Form1.resources
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project_tamagotchi.Properties.Resources.resources
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.csproj.GenerateResource.cache
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.csproj.CoreCompileInputs.cache
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\bin\Debug\project tamagotchi.exe.config
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\bin\Debug\project tamagotchi.exe
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\bin\Debug\project tamagotchi.pdb
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.exe
+C:\Users\jariv\source\repos\project tamagotchi\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.pdb
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\bin\Debug\project tamagotchi.exe.config
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\bin\Debug\project tamagotchi.exe
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\bin\Debug\project tamagotchi.pdb
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.csproj.AssemblyReference.cache
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project_tamagotchi.Form1.resources
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project_tamagotchi.Properties.Resources.resources
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.csproj.GenerateResource.cache
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.csproj.CoreCompileInputs.cache
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.exe
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project tamagotchi.pdb
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project_tamagotchi.Login.resources
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project .A1319889.Up2Date
+C:\Users\gijst\Downloads\eindproject (1)\eindproject\project tamagotchi\project tamagotchi\obj\Debug\project_tamagotchi.Register.resources
